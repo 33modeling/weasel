@@ -603,3 +603,33 @@ AgentLab은 릴리스마다 에이전트/모델 인자 클래스명이 바뀐다
 12. **`EXPERIMENTS.md`에 미완결 항목이 남아 있다.** "데이터셋 필드와 goal/궤적/스텝 정의
     두 가지가 아직 필요하다"는 요청 문단이 그대로 있어, 새 데이터셋용
     `convert_dataset.py` 매핑이 확정되지 않은 상태임을 나타낸다.
+
+## 구현 구조와 검증 경로
+
+WEASEL
+
+
+### 실행과 구성
+
+`scripts/_overlay_text_into_mm.py`, `scripts/_resume_eval.py`, `scripts/_vllm_qwen35.py`, `scripts/agentlab_eval.py`, `scripts/convert_dataset.py`, `scripts/convert_traindata.sh`, `scripts/download_data.sh`, `scripts/download_models.sh`
+
+### 코드에서 찾을 수 있는 동작
+
+| 구현 위치 | 함수 또는 타입 |
+|---|---|
+| `scripts/_overlay_text_into_mm.py` | `main` |
+| `scripts/_resume_eval.py` | `main` |
+| `scripts/_vllm_qwen35.py` | `_Qwen35TextConfig`, `Qwen3_5ForCausalLMTextStandalone`, `load_weights`, `remap` |
+| `scripts/agentlab_eval.py` | `build_agent_args`, `_filter_webarena_lite`, `main` |
+| `scripts/convert_dataset.py` | `load_rows`, `normalise_messages`, `main` |
+| `scripts/inspect_dataset.py` | `load_rows`, `shorten`, `main` |
+
+### 소스 배치
+
+추적 파일이 있는 주요 경로는 `scripts/`, `weasel/`, `docs/`, `assets/`입니다.
+
+### 적용 문서
+
+- `docs/ARCHITECTURE.md` (605행)
+
+검토 기준 커밋은 `7b807a0910059486b8cb9e42c83a0a0d6bb5facf`입니다.
