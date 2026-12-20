@@ -1,0 +1,1 @@
+Before editing, read the repository root [AGENTS.md](../../AGENTS.md) and any more specific instructions on the path to each target. Use the checks described there. If you cannot access the guide, say so.

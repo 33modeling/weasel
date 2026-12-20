@@ -1,3 +1,5 @@
+> **Before editing** · Read this guide and the [project overview](./README.md). Follow any more specific instructions along the path to each target file. Check the working tree for existing edits and identify the relevant tests before making changes.
+
 <!-- repo-navigation:begin -->
 # 에이전트 작업 가이드 · weasel
 
