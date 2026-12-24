@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 766" width="940" height="766" role="img" aria-labelledby="title description">
+<title id="title">weasel · Code structure</title>
+<desc id="description">main · main · main</desc>
+<rect width="940" height="766" rx="12" fill="#f5f8fa"/>
+<path d="M24 69H916" stroke="#b8cbd4"/>
+<text x="25" y="42" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="start" fill="#0f2e41">weasel</text>
+<text x="915" y="41" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="500" text-anchor="end" fill="#3c5869">Git  /  c0951c7d50</text>
+<rect x="24" y="150" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">main()</text>
+<text x="38" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">scripts/train_lora_sft.py</text>
+<text x="354" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 178 H397 M397 112 V244" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="178" r="3.5" fill="#0b7774"/>
+<path d="M397 112H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 107l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="103" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="84" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="107" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">parse_args()</text>
+<text x="540" y="129" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/train_lora_sft.py</text>
+<text x="904" y="108" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 178H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 173l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="169" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="150" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="173" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">load_records()</text>
+<text x="540" y="195" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/train_lora_sft.py</text>
+<text x="904" y="174" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 244H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 239l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="235" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="216" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="239" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">normalize_record()</text>
+<text x="540" y="261" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/train_lora_sft.py</text>
+<text x="904" y="240" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 286H916" stroke="#cedae0" stroke-dasharray="3 5"/>
+<rect x="24" y="366" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="389" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">main()</text>
+<text x="38" y="411" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">scripts/miniwob_report.py</text>
+<text x="354" y="390" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 394 H397 M397 328 V460" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="394" r="3.5" fill="#0b7774"/>
+<path d="M397 328H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 323l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="319" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="300" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="323" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">newest_study()</text>
+<text x="540" y="345" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/miniwob_report.py</text>
+<text x="904" y="324" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 394H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 389l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="385" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="366" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="389" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">extract_episodes()</text>
+<text x="540" y="411" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/miniwob_report.py</text>
+<text x="904" y="390" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 460H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 455l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="451" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="432" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="455" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">compute_stats()</text>
+<text x="540" y="477" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">scripts/miniwob_report.py</text>
+<text x="904" y="456" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 502H916" stroke="#cedae0" stroke-dasharray="3 5"/>
+<rect x="24" y="582" width="342" height="56" rx="7" fill="#0d5357" stroke="#0d5357"/>
+<text x="38" y="605" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#ffffff">main()</text>
+<text x="38" y="627" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#c4e2ea">weasel/select_clean.py</text>
+<text x="354" y="606" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#b0eadf">FN</text>
+<path d="M366 610 H397 M397 544 V676" stroke="#0b7774" stroke-width="2" fill="none"/>
+<circle cx="397" cy="610" r="3.5" fill="#0b7774"/>
+<path d="M397 544H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 539l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="535" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="516" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="539" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">load_bert_scorer()</text>
+<text x="540" y="561" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">weasel/select_clean.py</text>
+<text x="904" y="540" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 610H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 605l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="601" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="582" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="605" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">iter_records()</text>
+<text x="540" y="627" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">weasel/select_clean.py</text>
+<text x="904" y="606" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M397 676H516" stroke="#0b7774" stroke-width="1.8"/><path d="M514 671l10 5-10 5Z" fill="#0b7774"/>
+<text x="457" y="667" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b7774">calls</text>
+<rect x="526" y="648" width="390" height="56" rx="7" fill="#ffffff" stroke="#adbfcc"/>
+<text x="540" y="671" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700" text-anchor="start" fill="#14364a">walk_trajectory()</text>
+<text x="540" y="693" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="500" text-anchor="start" fill="#466274">weasel/select_clean.py</text>
+<text x="904" y="672" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="700" text-anchor="end" fill="#12625c">FN</text>
+<path d="M24 718H916" stroke="#b8cbd4"/>
+<text x="24" y="747" font-family="DejaVu Sans,Noto Sans CJK KR,sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#3e5968">Selected paths  ·  Each arrow names the relationship it shows.</text>
+<text x="915" y="747" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15" font-weight="500" text-anchor="end" fill="#3e5968">33modeling</text>
+</svg>

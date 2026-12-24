@@ -35,6 +35,36 @@ training dataset, it will be available here:
 
 - WEASEL-selected AgentTrek training dataset: [weasel_agenttrek_train_10k.json](https://drive.google.com/file/d/175XAk5NyMxVDRhJUN8x72V7EOfNVWUp2/view?usp=sharing)
 
+<!-- code-structure:begin -->
+## Code structure
+
+![weasel · Code structure](./docs/code-structure.svg)
+
+[Full-size SVG](./docs/code-structure.svg) · [Source tree `c0951c7d50`](https://github.com/33modeling/weasel/tree/c0951c7d50db65f10a0985865437e8bd034d7cd0)
+
+<details>
+<summary>Source paths and references</summary>
+
+- [`scripts/train_lora_sft.py:205`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L205) · [`main`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L205)
+  - [L206](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L206) calls → [`parse_args`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L42)
+  - [L224](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L224) calls → [`load_records`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L89)
+  - [L227](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L227) calls → [`normalize_record`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/train_lora_sft.py#L103)
+- [`scripts/miniwob_report.py:456`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L456) · [`main`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L456)
+  - [L469](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L469) calls → [`newest_study`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L40)
+  - [L474](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L474) calls → [`extract_episodes`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L119)
+  - [L477](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L477) calls → [`compute_stats`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/scripts/miniwob_report.py#L196)
+- [`weasel/select_clean.py:307`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L307) · [`main`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L307)
+  - [L347](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L347) calls → [`load_bert_scorer`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L220)
+  - [L370](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L370) calls → [`iter_records`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L70)
+  - [L373](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L373) calls → [`walk_trajectory`](https://github.com/33modeling/weasel/blob/c0951c7d50db65f10a0985865437e8bd034d7cd0/weasel/select_clean.py#L163)
+
+[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) · [docs/CODE.md](./docs/CODE.md)
+
+The map shows selected references at this revision. Follow the linked lines for execution order and branches.
+
+</details>
+<!-- code-structure:end -->
+
 ## Quickstart (cluster, `dev` branch)
 
 Scripted full stack for an 8×A100 80GB VM. Everything heavy goes to
