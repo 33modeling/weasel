@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="1000" height="624" viewBox="0 0 1000 624" font-family="DejaVu Sans Mono, Noto Sans CJK KR, monospace"><title id="label">weasel · Maintenance review</title><rect width="100%" height="100%" rx="12" fill="#f4f8fa"/>
+<text x="28" y="40" fill="#152f45" font-size="23" font-weight="650">weasel</text>
+<text x="797" y="39" fill="#425e70" font-size="17" font-weight="450">Git / 71b26663bf</text>
+<path d="M28 60L972 60" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="28" y="94" fill="#05635d" font-size="16" font-weight="650">01</text>
+<text x="75" y="94" fill="#152f45" font-size="19" font-weight="650">Where data enters, changes and leaves</text>
+<rect x="28" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="40" y="136" fill="#05635d" font-size="15" font-weight="650">Input</text>
+<text x="40" y="164" fill="#152f45" font-size="17" font-weight="650">parse_args</text>
+<text x="40" y="190" fill="#425e70" font-size="15" font-weight="450">…_lora_sft.py · L42</text>
+<rect x="267" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="279" y="136" fill="#05635d" font-size="15" font-weight="650">Process</text>
+<text x="279" y="164" fill="#152f45" font-size="17" font-weight="650">trainer</text>
+<text x="279" y="190" fill="#425e70" font-size="15" font-weight="450">…n_lora_sft.py · L2</text>
+<rect x="506" y="111" width="226" height="96" rx="6" fill="#deeeef"/>
+<text x="518" y="136" fill="#05635d" font-size="15" font-weight="650">Storage</text>
+<text x="518" y="164" fill="#152f45" font-size="17" font-weight="650">save_pretrained</text>
+<text x="518" y="190" fill="#425e70" font-size="15" font-weight="450">…lora_sft.py · L362</text>
+<rect x="745" y="111" width="226" height="96" rx="6" fill="#e2ebf4"/>
+<text x="757" y="136" fill="#05635d" font-size="15" font-weight="650">Output</text>
+<text x="757" y="164" fill="#152f45" font-size="17" font-weight="650">renders</text>
+<text x="757" y="190" fill="#425e70" font-size="15" font-weight="450">…_lora_sft.py · L22</text>
+<text x="28" y="244" fill="#05635d" font-size="16" font-weight="650">02</text>
+<text x="75" y="244" fill="#152f45" font-size="19" font-weight="650">Selected source order   /   train_lora_sft.py  ·  main</text>
+<path d="M164 267L164 465" stroke="#05635d" stroke-width="1.8"/>
+<text x="43" y="288" fill="#425e70" font-size="16" font-weight="450">L206</text>
+<path d="M165 282L244 282" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 282l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="277" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="288" fill="#152f45" font-size="17" font-weight="650">parse_args()</text>
+<text x="43" y="321" fill="#425e70" font-size="16" font-weight="450">L213</text>
+<path d="M165 315L244 315" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 315l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="310" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="321" fill="#152f45" font-size="17" font-weight="650">set_seed()</text>
+<text x="43" y="354" fill="#425e70" font-size="16" font-weight="450">L216</text>
+<path d="M165 348L244 348" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 348l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="343" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="354" fill="#152f45" font-size="17" font-weight="650">from_pretrained()</text>
+<text x="43" y="387" fill="#425e70" font-size="16" font-weight="450">L218</text>
+<path d="M165 381L244 381" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 381l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="376" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="387" fill="#152f45" font-size="17" font-weight="650">exit()</text>
+<text x="43" y="420" fill="#425e70" font-size="16" font-weight="450">L224</text>
+<path d="M165 414L244 414" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 414l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="409" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="420" fill="#152f45" font-size="17" font-weight="650">load_records()</text>
+<text x="43" y="453" fill="#425e70" font-size="16" font-weight="450">L227</text>
+<path d="M165 447L244 447" stroke="#05635d" stroke-width="1.8"/>
+<path d="M244 447l-9 -5v10Z" fill="#05635d"/>
+<text x="186" y="442" fill="#05635d" font-size="12" font-weight="450">call</text>
+<text x="266" y="453" fill="#152f45" font-size="17" font-weight="650">normalize_record()</text>
+<path d="M28 499L972 499" stroke="#b8ccd5" stroke-width="1.8"/>
+<text x="32" y="531" fill="#425e70" font-size="16" font-weight="450">Test files</text>
+<text x="32" y="565" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="270" y="531" fill="#425e70" font-size="16" font-weight="450">Cycles</text>
+<text x="270" y="565" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="508" y="531" fill="#425e70" font-size="16" font-weight="450">Exact copies</text>
+<text x="508" y="565" fill="#152f45" font-size="24" font-weight="650">0</text>
+<text x="746" y="531" fill="#425e70" font-size="16" font-weight="450">Over 80 lines</text>
+<text x="746" y="565" fill="#a44019" font-size="24" font-weight="650">5</text>
+<text x="30" y="600" fill="#425e70" font-size="16" font-weight="450">Static sample · Branches, nesting and async execution can change call order.</text>
+</svg>
